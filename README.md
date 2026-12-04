@@ -9,7 +9,7 @@
   - 1편 [코드 대신 증거를 보기로 했다](https://reasoner.kr/posts/evidence-over-code/)
   - 2편 [남들은 같은 문제를 어떻게 풀었나](https://reasoner.kr/posts/how-others-solved-it/)
 
-장비 제어 소프트웨어, 분석 코드, 웹서비스 레포에 들이며 다듬은 문서라, 되돌리기 비싼 환경에 맞춘 선이 남아 있습니다. 필요한 것만 가져가세요.
+장비 제어 소프트웨어, 분석 코드, 웹서비스 레포에 들이며 다듬은 문서라, 되돌리기 비싼 환경에 맞춰져 있습니다. 필요한 부분만 가져가세요.
 
 ## 쓰는 법
 1. `HANDBOOK.md`를 레포에 복사합니다 (예: `docs/agent-handbook.md`).
