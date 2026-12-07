@@ -1,0 +1,8 @@
+#!/bin/sh
+node tools/hooks/check-push-target.mjs
+status=$?
+# 브랜치 삭제만 하는 push는 확인 명령을 건너뛴다.
+[ "$status" -eq 3 ] && exit 0
+[ "$status" -ne 0 ] && exit "$status"
+# 레포의 확인 명령 (핸드북 6장). 없으면 이 줄을 지운다.
+npm run check
