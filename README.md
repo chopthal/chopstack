@@ -19,7 +19,8 @@
 
 ## 라이선스
 [CC BY 4.0](LICENSE). 출처(chopthal/chopstack)를 밝히면 자유롭게 복사·수정·재배포할 수 있습니다.
+`examples/`의 설정과 스크립트는 [MIT](examples/LICENSE)입니다.
 
 ---
 
-**English summary.** chopstack is a short handbook (in Korean) of shared rules for working with coding agents: change little that already works, prove "done" with evidence, turn repeated mistakes into hooks and lint instead of promises, and keep irreversible decisions (main merge, deploy) with a human. It grew out of equipment-control software, data-analysis code, and a web service. Licensed CC BY 4.0.
+**English summary.** chopstack is a short handbook (in Korean) of shared rules for working with coding agents: change little that already works, prove "done" with evidence, turn repeated mistakes into hooks and lint instead of promises, and keep irreversible decisions (main merge, deploy) with a human. It grew out of equipment-control software, data-analysis code, and a web service. Licensed CC BY 4.0; `examples/` is MIT.
