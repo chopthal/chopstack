@@ -4,7 +4,7 @@
 
 코딩 에이전트와 짝으로 일할 때 쓰는 공통 규칙, 「에이전트 핸드북」입니다. 각 레포에 사본을 두고, 에이전트가 일을 시작할 때 읽게 합니다.
 
-- 본문: [HANDBOOK.md](HANDBOOK.md) (v0.14, 범용 1~6장)
+- 본문: [HANDBOOK.md](HANDBOOK.md) (v0.16, 범용 1~6장)
 - 예시: [examples/](examples/) (레포에 들이는 절차, `AGENTS.md` 틀, 권한 설정, git hook)
 - 왜 만들었는지: [그래서 핸드북을 만들었다](https://reasoner.kr/posts/why-i-made-a-handbook/) (연재 3편)
   - 1편 [코드 대신 증거를 보기로 했다](https://reasoner.kr/posts/evidence-over-code/)
